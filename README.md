@@ -7,6 +7,8 @@
 ## Overview
 CPAL (Canvas Personal Learning Assistant) was a Retrieval-Augmented Generation (RAG) chatbot designed to answer Canvas LMS questions with concise, cited responses. It indexed Canvas Community guides and solved forum threads, retrieved relevant passages, and synthesized answers with links to original sources.
 
+![Screenshot of CPAL demo](/doc/cpal-demo.png)
+
 Not affiliated with Instructure.
 
 ## Key Capabilities
