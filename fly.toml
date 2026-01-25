@@ -4,7 +4,7 @@
 #
 
 app = 'cpal'
-primary_region = 'mia'
+primary_region = 'dfw'
 
 [build]
 image = 'cpal_image'
