@@ -1,11 +1,11 @@
-# CPAL — Canvas Personal Learning Assistant
+# CPAL — Canvas Personal Assistant for Learning
 
 > Status: Deprecated/Archived
 >
 > The Instructure Community site changed its structure, breaking many cited source links and the HTML selectors used by the extractor. CPAL is preserved for reference but is no longer maintained, and answers may reference stale or invalid URLs.
 
 ## Overview
-CPAL (Canvas Personal Learning Assistant) was a Retrieval-Augmented Generation (RAG) chatbot designed to answer Canvas LMS questions with concise, cited responses. It indexed Canvas Community guides and solved forum threads, retrieved relevant passages, and synthesized answers with links to original sources.
+CPAL (Canvas Personal Assistant for Learning) was a Retrieval-Augmented Generation (RAG) chatbot designed to answer Canvas LMS questions with concise, cited responses. It indexed Canvas Community guides and solved forum threads, retrieved relevant passages, and synthesized answers with links to original sources.
 
 ![Screenshot of CPAL demo](/doc/cpal-demo.png)
 
@@ -101,4 +101,4 @@ fly.toml           Fly.io deployment config
 AGPL-3.0 — see `LICENSE`.
 
 ## Acknowledgements
-Canvas Community content; FastAPI; React/Vite; Sentence-Transformers; Pinecone; Google Generative AI; SQLModel; Fly.io; Supabase.
+Canvas Community content; FastAPI; React/Vite; Sentence-Transformers;
